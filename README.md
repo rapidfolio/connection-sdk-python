@@ -89,3 +89,7 @@ uv run --locked mypy
 uv build --no-sources
 uv run --locked twine check --strict dist/*
 ```
+
+## Releasing
+
+Maintainers publish from a GitHub Release tagged `v<version>` on a commit already merged to `main`. The tag must match `project.version` in `pyproject.toml`. The `release.yml` workflow builds and checks the distributions before publishing through the `pypi` GitHub environment and PyPI Trusted Publishing.
