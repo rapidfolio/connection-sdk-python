@@ -61,7 +61,8 @@ asyncio.run(main())
 
 - Each worker runs one handler at a time. Set the stop event to finish the
   current poll and any invocation it claims before exiting. Use timeouts for
-  calls to internal services so shutdown can finish.
+  calls to internal services so shutdown can finish. Allow at least 40 seconds
+  for an idle poll to finish, plus the longest handler timeout.
 - Use simple JSON Schema object properties, required fields, primitive types,
   and enums. Register the same catalog in Sandbox and Live initially. To change
   an existing function contract, register the replacement under a new name.
