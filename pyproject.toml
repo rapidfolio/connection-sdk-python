@@ -34,3 +34,6 @@ select = ["E", "F", "I", "UP", "B", "ASYNC"]
 python_version = "3.11"
 strict = true
 files = ["src", "tests"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["/.github", "/uv.lock"]

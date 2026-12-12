@@ -3,6 +3,8 @@
 Expose internal Python functions to Rapidfolio procedures through a Private Connection.
 This worker makes outbound HTTPS requests to Rapidfolio. It requires no inbound port.
 
+Report security issues through the [private vulnerability form](https://github.com/rapidfolio/connection-sdk-python/security/advisories/new).
+
 ## Install from source
 
 Requires Python 3.11 or newer. In a virtual environment, run:
