@@ -75,7 +75,7 @@ asyncio.run(main())
 - The default runner is `https://run.rapidfolio.com`. Set `RAPID_API_URL` to
   override it with another HTTPS origin. Set `RAPID_WORKER_ID` to attach a
   stable diagnostic ID.
-- See the [Private Connection wire protocol](https://github.com/rapidfolio/connection-sdk-node/blob/574229b87c65ecafa8fe82307a84abd33dfe080b/docs/private-connection-protocol.md)
+- See the [Private Connection wire protocol](https://github.com/rapidfolio/connection-sdk-node/blob/1adc69cdbbf6ab020601d71f7154969f67cf6065/docs/private-connection-protocol.md)
   for endpoint and lease details.
 
 ## Development
