@@ -72,7 +72,7 @@ asyncio.run(main())
   progress. A heartbeat extends the claim. The procedure still has its own
   timeout. A lost result does not tell you whether an upstream side effect
   happened, so start with read-only handlers.
-- The default runner is `https://run.rapidfolio.com`. Set `RAPID_API_URL` to
+- The default runner is `https://api.rapidfolio.com`. Set `RAPID_API_URL` to
   override it with another HTTPS origin. Set `RAPID_WORKER_ID` to attach a
   stable diagnostic ID.
 - See the [Private Connection wire protocol](https://github.com/rapidfolio/connection-sdk-node/blob/1adc69cdbbf6ab020601d71f7154969f67cf6065/docs/private-connection-protocol.md)

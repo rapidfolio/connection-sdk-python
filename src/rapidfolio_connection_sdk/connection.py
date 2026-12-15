@@ -25,7 +25,7 @@ from ._protocol import (
 )
 
 log = logging.getLogger(__name__)
-DEFAULT_RUNNER_URL = "https://run.rapidfolio.com"
+DEFAULT_RUNNER_URL = "https://api.rapidfolio.com"
 
 
 @dataclass(frozen=True)

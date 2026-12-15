@@ -277,4 +277,4 @@ def test_poll_configuration_error_stops_worker(runner: MockRunner) -> None:
 
 def test_runner_url_requires_an_origin() -> None:
     with pytest.raises(ValueError, match="runner origin"):
-        Connection(base_url="https://run.rapidfolio.com/prefix")
+        Connection(base_url="https://api.rapidfolio.com/prefix")
